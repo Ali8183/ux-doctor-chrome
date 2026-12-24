@@ -1,4 +1,16 @@
-# UX Doktor - Chrome Extension 🔍
+# UX Doctor · Chrome extension
+
+Review a page against six design principles, including visibility, feedback and consistency. The extension combines a Chrome popup, content scripts and an optional n8n integration.
+
+### Try it locally
+
+1. Download or clone the source and open `chrome://extensions`.
+2. Enable Developer mode, choose **Load unpacked** and select the directory containing `manifest.json`.
+3. Try the popup on a public sample page. Inspect the findings alongside [the analyzer](analyzer.js).
+
+**Data handling.** The content script matches all URLs. When the webhook is used, it sends the page URL, title and analysis to n8n. Review [the permissions](manifest.json) and [request handling](background.js) before testing. Avoid sensitive pages.
+
+## Türkçe
 
 Don Norman'ın UX prensipleri ile web sayfalarını analiz eden Chrome eklentisi.
 
